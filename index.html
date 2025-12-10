@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Modular App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="navbar-container"></header>
+    <main>
+        <h2>Welcome to the Modular JavaScript Application</h2>
+        <div class="cta-buttons">
+    <button class="main-cta-btn" onclick="window.location.href='login.html'">Login</button>
+    <button class="main-cta-btn" onclick="window.location.href='signup.html'">Signup</button>
+</div>
+    </main>
+    <footer id="footer-container"></footer>
+    
+    <script type="module">
+        import { createNavbar } from './modules/navbar.js';
+        import { createFooter } from './modules/footer.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.prepend(createNavbar());
+            document.body.appendChild(createFooter());
+        });
+    </script>
+</body>
+</html>
